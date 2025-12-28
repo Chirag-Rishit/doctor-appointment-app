@@ -1,0 +1,573 @@
+/* DoctorModal.css - Modern doctor information modal styling with unique class names */
+
+/* Modal Overlay */
+.doctor-modal-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(8px) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 99999 !important;
+  padding: 1rem !important;
+  animation: doctorFadeIn 0.3s ease-out !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+}
+
+@keyframes doctorFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Modal Container */
+.doctor-modal-container {
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25) !important;
+  width: 100% !important;
+  max-width: 800px !important;
+  max-height: 90vh !important;
+  overflow-y: auto !important;
+  position: relative !important;
+  animation: doctorSlideUp 0.4s ease-out !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+
+@keyframes doctorSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Modal Header */
+.doctor-modal-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 2rem 2rem 1.5rem 2rem !important;
+  border-bottom: 2px solid #f1f5f9 !important;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%) !important;
+  border-radius: 24px 24px 0 0 !important;
+}
+
+.doctor-modal-title {
+  font-size: 1.75rem !important;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  margin: 0 !important;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+.doctor-modal-close {
+  background: #f1f5f9 !important;
+  border: none !important;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  font-size: 1.5rem !important;
+  color: #64748b !important;
+  transition: all 0.3s ease !important;
+  font-weight: 300 !important;
+}
+
+.doctor-modal-close:hover {
+  background: #ef4444 !important;
+  color: white !important;
+  transform: scale(1.1) !important;
+}
+
+/* Modal Content */
+.doctor-modal-content {
+  padding: 2rem !important;
+}
+
+/* Doctor Profile Section */
+.doctor-profile {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1.5rem !important;
+  margin-bottom: 2rem !important;
+  padding: 2rem !important;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%) !important;
+  border-radius: 20px !important;
+  border: 2px solid #e0f2fe !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.doctor-profile::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -50% !important;
+  right: -20% !important;
+  width: 200px !important;
+  height: 200px !important;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 70%) !important;
+  border-radius: 50% !important;
+}
+
+.doctor-avatar {
+  width: 100px !important;
+  height: 100px !important;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+  color: white !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3) !important;
+  border: 4px solid white !important;
+  position: relative !important;
+  z-index: 1 !important;
+  flex-shrink: 0 !important;
+}
+
+.doctor-avatar::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -2px !important;
+  left: -2px !important;
+  right: -2px !important;
+  bottom: -2px !important;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+  border-radius: 50% !important;
+  z-index: -1 !important;
+  animation: doctorPulse 2s infinite !important;
+}
+
+@keyframes doctorPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.3;
+  }
+}
+
+.doctor-details {
+  flex: 1 !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+.doctor-name {
+  font-size: 1.75rem !important;
+  font-weight: 700 !important;
+  color: #1e293b !important;
+  margin: 0 0 0.5rem 0 !important;
+  background: linear-gradient(135deg, #1e293b, #475569) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+.doctor-specialty {
+  font-size: 1.1rem !important;
+  color: #3b82f6 !important;
+  font-weight: 600 !important;
+  margin: 0 0 1rem 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+}
+
+.doctor-specialty::before {
+  content: '🩺' !important;
+  font-size: 1rem !important;
+}
+
+.doctor-rating {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.75rem !important;
+}
+
+.rating-stars {
+  font-size: 1.25rem !important;
+  color: #fbbf24 !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1) !important;
+}
+
+.rating-score {
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: #64748b !important;
+  background: #f1f5f9 !important;
+  padding: 0.25rem 0.75rem !important;
+  border-radius: 20px !important;
+}
+
+/* Doctor Info Grid */
+.doctor-info-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+  gap: 1.5rem !important;
+  margin-bottom: 2rem !important;
+}
+
+.info-card {
+  background: white !important;
+  border: 2px solid #f1f5f9 !important;
+  border-radius: 16px !important;
+  padding: 1.5rem !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 1rem !important;
+  transition: all 0.3s ease !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.info-card::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 4px !important;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+  transform: scaleX(0) !important;
+  transition: transform 0.3s ease !important;
+}
+
+.info-card:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+  border-color: #e0f2fe !important;
+}
+
+.info-card:hover::before {
+  transform: scaleX(1) !important;
+}
+
+.info-icon {
+  font-size: 1.5rem !important;
+  width: 50px !important;
+  height: 50px !important;
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe) !important;
+  border-radius: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  border: 2px solid #e0f2fe !important;
+}
+
+.info-content h4 {
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: #374151 !important;
+  margin: 0 0 0.5rem 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+}
+
+.info-content h4::before {
+  content: '' !important;
+  width: 4px !important;
+  height: 4px !important;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+  border-radius: 50% !important;
+}
+
+.info-content p {
+  font-size: 0.95rem !important;
+  color: #64748b !important;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+/* Doctor About Section */
+.doctor-about {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%) !important;
+  border: 2px solid #fbbf24 !important;
+  border-radius: 16px !important;
+  padding: 1.5rem !important;
+  margin-bottom: 2rem !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.doctor-about::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -50% !important;
+  right: -20% !important;
+  width: 150px !important;
+  height: 150px !important;
+  background: radial-gradient(circle, rgba(251, 191, 36, 0.1) 0%, transparent 70%) !important;
+  border-radius: 50% !important;
+}
+
+.doctor-about h4 {
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+  color: #92400e !important;
+  margin: 0 0 1rem 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.75rem !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+.doctor-about h4::before {
+  content: '👨‍⚕️' !important;
+  font-size: 1.1rem !important;
+}
+
+.doctor-about p {
+  font-size: 0.95rem !important;
+  color: #78350f !important;
+  margin: 0 !important;
+  line-height: 1.6 !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Modal Actions */
+.doctor-modal-actions {
+  display: flex !important;
+  gap: 1rem !important;
+  justify-content: flex-end !important;
+  padding-top: 2rem !important;
+  border-top: 2px solid #f1f5f9 !important;
+  margin-top: 2rem !important;
+}
+
+.doctor-btn {
+  padding: 0.875rem 2rem !important;
+  border-radius: 12px !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+  transition: all 0.3s ease !important;
+  min-width: 140px !important;
+  border: none !important;
+  cursor: pointer !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.doctor-btn::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: -100% !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent) !important;
+  transition: left 0.5s ease !important;
+}
+
+.doctor-btn:hover::before {
+  left: 100% !important;
+}
+
+.doctor-btn-secondary {
+  background: #f1f5f9 !important;
+  border: 2px solid #e2e8f0 !important;
+  color: #64748b !important;
+}
+
+.doctor-btn-secondary:hover {
+  background: #e2e8f0 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+.doctor-btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3) !important;
+}
+
+.doctor-btn-primary:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .doctor-modal-overlay {
+    padding: 0.5rem !important;
+  }
+  
+  .doctor-modal-container {
+    max-width: 100% !important;
+    max-height: 95vh !important;
+    border-radius: 20px !important;
+  }
+  
+  .doctor-modal-header {
+    padding: 1.5rem 1.5rem 1rem 1.5rem !important;
+  }
+  
+  .doctor-modal-title {
+    font-size: 1.5rem !important;
+  }
+  
+  .doctor-modal-content {
+    padding: 1.5rem !important;
+  }
+  
+  .doctor-profile {
+    flex-direction: column !important;
+    text-align: center !important;
+    padding: 1.5rem !important;
+  }
+  
+  .doctor-avatar {
+    width: 80px !important;
+    height: 80px !important;
+    font-size: 1.5rem !important;
+  }
+  
+  .doctor-name {
+    font-size: 1.5rem !important;
+  }
+  
+  .doctor-info-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+  
+  .info-card {
+    padding: 1.25rem !important;
+  }
+  
+  .doctor-modal-actions {
+    flex-direction: column !important;
+    gap: 0.75rem !important;
+  }
+  
+  .doctor-btn {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .doctor-modal-header {
+    padding: 1.25rem 1.25rem 0.75rem 1.25rem !important;
+  }
+  
+  .doctor-modal-content {
+    padding: 1.25rem !important;
+  }
+  
+  .doctor-profile {
+    padding: 1.25rem !important;
+  }
+  
+  .doctor-modal-title {
+    font-size: 1.25rem !important;
+  }
+  
+  .doctor-name {
+    font-size: 1.25rem !important;
+  }
+  
+  .info-card {
+    padding: 1rem !important;
+  }
+  
+  .info-icon {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 1.25rem !important;
+  }
+}
+
+/* Scrollbar Styling */
+.doctor-modal-container::-webkit-scrollbar {
+  width: 8px !important;
+}
+
+.doctor-modal-container::-webkit-scrollbar-track {
+  background: #f1f5f9 !important;
+  border-radius: 4px !important;
+}
+
+.doctor-modal-container::-webkit-scrollbar-thumb {
+  background: #cbd5e1 !important;
+  border-radius: 4px !important;
+}
+
+.doctor-modal-container::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8 !important;
+}
+
+/* Focus States for Accessibility */
+.doctor-modal-close:focus,
+.doctor-btn:focus {
+  outline: 2px solid #3b82f6 !important;
+  outline-offset: 2px !important;
+}
+
+/* Animation for info cards */
+.info-card {
+  animation: doctorSlideInUp 0.5s ease-out !important;
+}
+
+.info-card:nth-child(1) { animation-delay: 0.1s !important; }
+.info-card:nth-child(2) { animation-delay: 0.2s !important; }
+.info-card:nth-child(3) { animation-delay: 0.3s !important; }
+.info-card:nth-child(4) { animation-delay: 0.4s !important; }
+
+@keyframes doctorSlideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover effects for interactive elements */
+.doctor-profile:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.1) !important;
+  transition: all 0.3s ease !important;
+}
+
+.doctor-about:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 15px rgba(251, 191, 36, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
